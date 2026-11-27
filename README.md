@@ -1,3 +1,9 @@
+# Diolino Desktop
+
+Edição desktop baseada no [Super Productivity v20.1.0](https://github.com/super-productivity/super-productivity/releases/tag/v20.1.0), com marca Diolino Desktop. O código original e os créditos seguem a licença MIT deste repositório. Este fork é independente do Projeto Diolino original.
+
+A documentação original do Super Productivity segue abaixo.
+
 <a href="https://super-productivity.com/"><img alt="Banner" src="docs/screens/banner.png"/></a>
 
 <p align="center">

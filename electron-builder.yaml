@@ -1,5 +1,5 @@
 appId: superProductivity
-productName: Super Productivity
+productName: Diolino Desktop
 artifactName: ${name}-${arch}.${ext}
 
 files:
